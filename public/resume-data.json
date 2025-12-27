@@ -1,0 +1,142 @@
+{
+  "name": "NIKHIL KUMAR GAUR",
+  "contact": {
+    "location": "Noida, India",
+    "phone": "+91-9971468634",
+    "email": "nikgaur241@gmail.com"
+  },
+  "summary": "Staff-level Software Engineer, Solution Architect, and AI Engineer with 10+ years of experience designing, building, and operating large-scale distributed systems across automation and data-intensive platforms. Strong expertise in Python and Node.js backend systems, API-first and event-driven architectures, real-time and asynchronous processing, and reliability-focused system design. Extensive hands-on experience delivering production AI and ML systems including LLM-based agents, Retrieval-Augmented Generation (RAG), fine-tuning and adaptation (LoRA / PEFT), semantic search, anomaly detection, and intelligent automation. Proven track record of end-to-end ownership, system architecture leadership, and cross-team impact.",
+  "skills": [
+    {
+      "category": "Backend & Distributed Systems",
+      "items": "Python, Node.js, JavaScript, TypeScript • FastAPI, Flask • RESTful APIs (versioning, backward compatibility) • Asynchronous & event-driven systems • Distributed workflows & background jobs • ETL pipelines • Bulk & high-volume data processing • Idempotency, retries, fault tolerance"
+    },
+    {
+      "category": "AI / Machine Learning",
+      "items": "Large Language Models (OpenAI, Anthropic, LLaMA) • Fine-tuning & adaptation (LoRA, PEFT) • Prompt engineering (zero-shot, few-shot, ReAct) • Retrieval-Augmented Generation (RAG) • Embeddings & semantic search • Vector databases (FAISS, Pinecone, Chroma) • AI agents, tool calling, orchestration & safety guards • Classical ML (anomaly detection, ranking, scoring, heuristics) • Feature engineering, model evaluation & offline validation"
+    },
+    {
+      "category": "Data & Platform Engineering",
+      "items": "PostgreSQL, MySQL, NoSQL data stores • Schema design, migrations, indexing, query optimization • Transaction management & data consistency • Feature stores, data pipelines & ETL workflows • Data quality checks, validation frameworks & reconciliation"
+    },
+    {
+      "category": "Frontend, Cloud & DevOps",
+      "items": "React, Angular • AWS-based cloud architectures (compute, storage, networking, managed databases) • CI/CD pipelines • Monitoring, logging, alerting & production observability • Scalability, cost optimization & reliability engineering"
+    },
+    {
+      "category": "Leadership & Ownership",
+      "items": "Architecture ownership • Mentoring and leading teams (7–8 engineers) • Long-running client ownership & integrations • Cross-functional collaboration"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Senior Solution Architect / Senior Software Engineer / AI Engineer",
+      "company": "Criteo",
+      "location": "Gurgaon, India",
+      "duration": "Nov 2021 – Present",
+      "overview": "Owned architecture and delivery of large-scale distributed systems powering campaign execution, creative optimization, spend management, and revenue-critical workflows. Built API-first and event-driven backend services using Python and Node.js, backed by relational and NoSQL data stores. Designed and operated ML- and LLM-powered systems in production, deployed on AWS-based cloud infrastructure with strong focus on scalability, reliability, and observability.",
+      "projectsHeader": "Key Projects",
+      "projects": [
+        {
+          "name": "AI Campaign Performance Intelligence Platform",
+          "bullets": [
+            "Built AI-driven analytics systems to explain performance, efficiency, and conversion trends at scale",
+            "Implemented RAG pipelines using embeddings and vector databases (FAISS / Pinecone)",
+            "Served insights via low-latency APIs backed by relational and NoSQL stores"
+          ]
+        },
+        {
+          "name": "Multi-LLM Orchestration & AI Automation Framework",
+          "bullets": [
+            "Designed orchestration layer for OpenAI, Anthropic, and LLaMA using structured prompts and tool calling",
+            "Built agent-style workflows with RAG, validation, fallback strategies, and cost controls"
+          ]
+        },
+        {
+          "name": "Spend & Performance Anomaly Detection System",
+          "bullets": [
+            "Built ML-driven anomaly detection pipelines to identify spikes, drops, and abnormal patterns",
+            "Combined statistical heuristics with ML models and automated alerting workflows"
+          ]
+        },
+        {
+          "name": "Creative & Campaign Optimization Platforms",
+          "bullets": [
+            "Designed backend services supporting rich-media creatives, rules, and performance signals",
+            "Reduced manual operational overhead while improving system scalability"
+          ]
+        },
+        {
+          "name": "JiraOps Route — AI-Based Operational Routing",
+          "bullets": [
+            "Built LLM-driven routing systems integrating classification, prioritization, and workload-aware assignment"
+          ]
+        }
+      ],
+      "page": 1
+    },
+    {
+      "title": "Technical Head",
+      "company": "ISKPRO Pvt. Ltd. (formerly Afycon Technologies)",
+      "location": "Noida, India",
+      "duration": "Sep 2016 – Nov 2021",
+      "overview": "Led technical strategy and execution across multiple client platforms, combining hands-on system design with team leadership. Built distributed backend systems using Python and Node.js, backed by relational and NoSQL data stores, and deployed on AWS cloud infrastructure. Owned integrations, data consistency, system scalability, and production reliability.",
+      "projectsHeader": "Key Projects",
+      "projects": [
+        {
+          "name": "Distributed Backend Platforms & Database Optimization",
+          "bullets": [
+            "Designed scalable backend systems using Python, Node.js, PostgreSQL, and NoSQL data stores",
+            "Implemented indexing, sharding, caching, and query optimizations for high-throughput systems"
+          ]
+        },
+        {
+          "name": "ClickUp API Integration & Automation Platform",
+          "bullets": [
+            "Owned long-term ClickUp integrations with reliable automation, monitoring, and retry mechanisms",
+            "Ensured data consistency across distributed synchronization workflows"
+          ]
+        },
+        {
+          "name": "Real-Time Systems & Auction-Style Platforms",
+          "bullets": [
+            "Built real-time backend systems handling concurrent users and time-sensitive workflows",
+            "Applied ML-based logic for pricing, ranking, and behavior-driven decisioning"
+          ]
+        }
+      ],
+      "page": 2
+    },
+    {
+      "title": "Senior Software Developer",
+      "company": "Afycon Technologies",
+      "location": "Noida, India",
+      "duration": "Nov 2015 – Aug 2016",
+      "overview": "Joined as Software Developer and promoted to Senior Software Developer based on performance. Built backend-heavy systems using Python and Node.js, working with relational and NoSQL databases, RESTful APIs, and distributed service patterns. Developed strong foundation in system design, performance optimization, and production debugging.",
+      "projectsHeader": "Key Contributions",
+      "projects": [
+        {
+          "name": "Microservices & Distributed Backend Systems",
+          "bullets": [
+            "Developed backend services using Python and Node.js with RESTful APIs",
+            "Worked with load balancing, distributed caching, and service modularization"
+          ]
+        },
+        {
+          "name": "Legacy System Modernization",
+          "bullets": [
+            "Refactored monolithic systems into maintainable service-oriented architectures",
+            "Improved performance, reliability, and development velocity"
+          ]
+        }
+      ],
+      "page": 2
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Computer Applications (BCA)",
+      "institution": "Sikkim Manipal University"
+    }
+  ]
+}
